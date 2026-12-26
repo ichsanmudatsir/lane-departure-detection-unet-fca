@@ -4,3 +4,8 @@ numpy
 opencv-python
 matplotlib
 tqdm
+scipy
+scikit-learn
+seaborn
+pillow
+fvcore
